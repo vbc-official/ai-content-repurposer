@@ -1,15 +1,7 @@
 ---
 name: ai-content-repurposer
-description: "Turn one long-form article, video, or report into 10+ platform-native content assets. / Chuyển hóa một nội dung dài thành hơn 10 định dạng đăng đa kênh mạng xã hội."
-metadata:
-  title: "AI Content Repurposer"
-  group: "Global Bilingual"
-  target_users: "Content Teams, Solo Creators / Đội nội dung, Nhà sáng tạo"
-  menu_categories:
-    - "Marketing"
-    - "Writing"
-    - "Automation"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Content Repurposer: Turn one long-form article, video, or report into 10+ platform-native content assets. / Chuyển hóa một nội dung dài thành hơn 10 định dạng đăng đa kênh mạng xã hội.
 ---
 
 # AI Content Repurposer
