@@ -1,7 +1,7 @@
 ---
 name: ai-content-repurposer
 description: >-
-  Use when applying AI Content Repurposer: Turn one long-form article, video, or report into 10+ platform-native content assets. / Chuyển hóa một nội dung dài thành hơn 10 định dạng đăng đa kênh mạng xã hội.
+  Use when you need to turn one long-form article, video, or report into 10+ platform-native content assets | Kích hoạt khi cần chuyển hóa một nội dung dài thành hơn 10 định dạng đăng đa kênh mạng xã hội.
 ---
 
 # AI Content Repurposer
